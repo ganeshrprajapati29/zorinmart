@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+@import 'tailwindcss';
+
+/* ZorinMart design tokens — client brief: Royal Blue #073A98 + Vibrant Orange #FF7A00 + White. Keep in sync with the app's tokens.dart. */
+@theme {
+  --font-sans: 'Inter', ui-sans-serif, system-ui, 'Segoe UI', Roboto, Arial, sans-serif;
+
+  --color-navy-950: #02123f;
+  --color-navy-900: #04256b;
+  --color-navy-800: #073a98;
+  --color-navy-700: #0a47c2;
+  --color-navy-50: #eef3ff;
+  --color-brand: #073a98;
+  --color-brand-blue: #0a47c2;
+  --color-cta: #f57300;
+  --color-cta-bright: #ff9a2e;
+  --color-cta-600: #e06200;
+  --color-cta-50: #fff3e6;
+  --color-cream: #f5f8ff;
+  --color-line: #e5e7eb;
+  --color-ink: #111827;
+  --color-muted: #6b7280;
+
+  --radius-card: 12px;
+  --shadow-card: 0 1px 2px rgb(16 24 40 / 0.04), 0 1px 3px rgb(16 24 40 / 0.06);
+  --shadow-lift: 0 12px 28px -8px rgb(7 58 152 / 0.18), 0 4px 10px -4px rgb(16 24 40 / 0.08);
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-white font-sans text-ink antialiased;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-brand-blue);
+    outline-offset: 2px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-[1280px] px-4 sm:px-6 lg:px-8;
+  }
+  .card {
+    @apply rounded-[var(--radius-card)] border border-line bg-white shadow-[var(--shadow-card)];
+  }
+  .section-title {
+    @apply text-2xl font-extrabold tracking-tight text-navy-800 sm:text-[28px];
+  }
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .field-label {
+    @apply mb-1.5 block text-sm font-medium text-ink;
+  }
+  .field-input {
+    @apply block w-full rounded-lg border border-line bg-white px-3 py-2.5 text-sm text-ink placeholder:text-gray-400 transition focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/15 focus:outline-none disabled:bg-gray-50;
+  }
+  .field-input[aria-invalid='true'] {
+    @apply border-red-400 focus:border-red-500 focus:ring-red-500/15;
+  }
+  .prose-gek p { @apply mb-4 leading-7 text-gray-700; }
+}
+
+@keyframes shimmer {
+  100% { transform: translateX(100%); }
+}

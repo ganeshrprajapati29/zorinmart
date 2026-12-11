@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="rccar red"><rect width="400" height="400" fill="#EAF0FD"/><ellipse cx="200" cy="330" rx="130" ry="16" fill="#000" opacity=".07"/>
+    <path d="M70 250 v-40 l50 -10 40 -46 h100 l48 46 22 10 v40 z" fill="#D7263D"/><path d="M170 162 h82 l34 38 h-124z" fill="#BFD6FF"/>
+    <circle cx="130" cy="262" r="34" fill="#14213D"/><circle cx="130" cy="262" r="14" fill="#C9D2E0"/><circle cx="282" cy="262" r="34" fill="#14213D"/><circle cx="282" cy="262" r="14" fill="#C9D2E0"/>
+    <path d="M300 150 v-60" stroke="#14213D" stroke-width="5"/><circle cx="300" cy="86" r="7" fill="#FF7A00"/></svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" width="480" height="600">
+<defs>
+<linearGradient id="sky-delhi" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F97316"/><stop offset=".55" stop-color="#FDBA74"/><stop offset="1" stop-color="#FEF3C7"/></linearGradient>
+</defs>
+<rect width="480" height="600" fill="url(#sky-delhi)"/>
+<circle cx="360" cy="150" r="64" fill="#FFF7ED" opacity=".55"/><circle cx="360" cy="150" r="40" fill="#FFFBEB" opacity=".8"/>
+<path d="M0 400 Q120 340 240 380 T480 360 L480 600 L0 600 Z" fill="#0B1B44" opacity=".18"/>
+<rect x="150" y="250" width="180" height="26" fill="#0B1B44"/><rect x="160" y="232" width="160" height="22" fill="#0B1B44"/>
+<rect x="200" y="214" width="80" height="20" fill="#0B1B44"/><path d="M220 214 Q240 186 260 214 Z" fill="#0B1B44"/>
+<path d="M160 276 L160 470 L208 470 L208 352 A32 32 0 0 1 272 352 L272 470 L320 470 L320 276 Z" fill="#0B1B44"/>
+<rect x="0" y="470" width="480" height="130" fill="#0B1B44" opacity=".7"/>
+</svg>

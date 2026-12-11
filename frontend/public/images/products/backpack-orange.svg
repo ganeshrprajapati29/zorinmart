@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="backpack orange"><rect width="400" height="400" fill="#EAF0FD"/><ellipse cx="200" cy="330" rx="130" ry="16" fill="#000" opacity=".07"/>
+    <path d="M160 96 a40 40 0 0 1 80 0" fill="none" stroke="#14213D" stroke-width="14"/>
+    <rect x="110" y="96" width="180" height="234" rx="50" fill="#FF7A00"/><rect x="140" y="210" width="120" height="96" rx="20" fill="#e05b00"/><rect x="140" y="226" width="120" height="8" fill="#14213D" opacity=".5"/><rect x="186" y="120" width="28" height="60" rx="8" fill="#fff" opacity=".35"/></svg>

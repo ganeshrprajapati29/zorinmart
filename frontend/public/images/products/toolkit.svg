@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img"><defs><radialGradient id="bg-accessory-400" cx=".5" cy=".42" r=".75"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".55" stop-color="#FDF4FB"/><stop offset="1" stop-color="#FBE3F4"/></radialGradient></defs>
+<rect width="400" height="400" fill="url(#bg-accessory-400)"/><g transform="translate(20 14) scale(0.9)"><ellipse cx="200" cy="316" rx="140" ry="10" fill="#0F172A" opacity=".12"/>
+<rect x="170" y="110" width="60" height="30" rx="8" fill="none" stroke="#334155" stroke-width="10"/>
+<rect x="80" y="136" width="240" height="170" rx="18" fill="#FF5100"/>
+<rect x="80" y="190" width="240" height="14" fill="#000" opacity=".15"/>
+<rect x="180" y="182" width="40" height="30" rx="6" fill="#F8FAFC"/>
+<path d="M120 250 L170 250 M130 270 L190 270" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".6"/></g></svg>

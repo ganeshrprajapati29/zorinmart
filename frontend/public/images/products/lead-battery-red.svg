@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img"><defs><radialGradient id="bg-battery-400" cx=".5" cy=".42" r=".75"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".55" stop-color="#F0F8FF"/><stop offset="1" stop-color="#D6ECFF"/></radialGradient></defs>
+<rect width="400" height="400" fill="url(#bg-battery-400)"/><g transform="translate(20 14) scale(0.9)"><ellipse cx="200" cy="316" rx="120" ry="10" fill="#0F172A" opacity=".12"/>
+<rect x="122" y="112" width="34" height="26" rx="4" fill="#DC2626"/><rect x="244" y="112" width="34" height="26" rx="4" fill="#111827"/>
+<rect x="94" y="132" width="212" height="34" rx="8" fill="#b01e1e"/>
+<rect x="100" y="160" width="200" height="146" rx="10" fill="#1F2937"/>
+<rect x="100" y="196" width="200" height="56" fill="#DC2626"/>
+<path transform="translate(188 202) scale(1.1)" d="M14 0 L0 22 L10 22 L5 40 L24 14 L13 14 L20 0 Z" fill="#fff"/>
+<text x="139" y="128" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#fff" text-anchor="middle">+</text>
+<text x="261" y="128" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#fff" text-anchor="middle">−</text>
+<rect x="118" y="270" width="80" height="8" rx="4" fill="#475569"/><rect x="118" y="284" width="50" height="8" rx="4" fill="#334155"/></g></svg>

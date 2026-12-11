@@ -1,0 +1,268 @@
+{
+ "high-speed-scooters": [
+  "c1:electric-scooters:52",
+  "c2:x-ckd:15",
+  "c3:x-scooter:28",
+  "c3:x-scooter:41",
+  "c3:x-scooter:40",
+  "c1:electric-scooters:1"
+ ],
+ "low-speed-scooters": [
+  "c1:electric-scooters:1",
+  "c3:x-scooter:35",
+  "c3:x-scooter:42",
+  "c1:electric-scooters:10",
+  "c3:x-scooter:44",
+  "c1:electric-scooters:11",
+  "c3:x-scooter:41"
+ ],
+ "electric-motorcycles": [
+  "c1:electric-scooters:52",
+  "c2:x-electrical:80",
+  "c2:x-electrical:87",
+  "c2:x-electrical:88",
+  "c2:x-electrical:84"
+ ],
+ "electric-mopeds": [
+  "c1:electric-scooters:10",
+  "c3:x-scooter:35",
+  "c1:electric-scooters:11",
+  "c3:x-scooter:42",
+  "c3:x-scooter:43",
+  "c3:x-scooter:44",
+  "c2:x-acc:5"
+ ],
+ "delivery-scooters": [
+  "c3:x-scooter:48",
+  "c1:electric-scooters:10",
+  "c2:x-cargo:12",
+  "c3:x-scooter:43",
+  "c1:electric-scooters:52"
+ ],
+ "passenger-e-rickshaws": [
+  "c1:e-rickshaws:35",
+  "c1:e-rickshaws:36",
+  "c1:e-rickshaws:37",
+  "c1:e-rickshaws:38",
+  "c1:e-rickshaws:39",
+  "c1:e-rickshaws:45",
+  "c1:e-rickshaws:60",
+  "c1:e-rickshaws:68",
+  "c1:e-rickshaws:66",
+  "c1:electric-scooters:64"
+ ],
+ "e-loaders": [
+  "c2:x-cargo:12",
+  "c1:l5-cargo-vehicles:8",
+  "c1:l5-cargo-vehicles:7",
+  "c2:x-cargo:0",
+  "c1:e-rickshaws:23"
+ ],
+ "e-carts": [
+  "c1:e-rickshaws:69",
+  "c1:e-rickshaws:70",
+  "c1:e-rickshaws:72",
+  "c1:e-rickshaws:73",
+  "c1:e-rickshaws:76"
+ ],
+ "e-auto-l5m": [
+  "c1:e-rickshaws:2",
+  "c1:e-rickshaws:3",
+  "c1:e-rickshaws:6",
+  "c1:e-rickshaws:7",
+  "c1:e-rickshaws:12",
+  "c1:e-rickshaws:29",
+  "c1:e-rickshaws:32",
+  "c1:e-rickshaws:59",
+  "c1:e-rickshaws:63",
+  "c1:e-rickshaws:4"
+ ],
+ "container-body-cargo": [
+  "c1:l5-cargo-vehicles:0",
+  "c1:l5-cargo-vehicles:8",
+  "c1:l5-cargo-vehicles:6",
+  "c2:x-cargo:12"
+ ],
+ "open-deck-cargo": [
+  "c2:x-cargo:12",
+  "c1:l5-cargo-vehicles:7",
+  "c2:x-cargo:0",
+  "c1:e-rickshaws:8"
+ ],
+ "waste-collection-vehicles": [
+  "c2:x-cargo:4",
+  "c1:l5-cargo-vehicles:6",
+  "c2:x-cargo:12"
+ ],
+ "refrigerated-cargo": [
+  "c1:l5-cargo-vehicles:0",
+  "c1:l5-cargo-vehicles:8",
+  "c1:l5-cargo-vehicles:6"
+ ],
+ "lithium-ion-battery-packs": [
+  "c1:ev-batteries:114",
+  "c1:ev-batteries:133",
+  "c1:ev-batteries:128",
+  "c1:ev-batteries:25",
+  "c1:ev-batteries:47"
+ ],
+ "lfp-batteries": [
+  "c1:ev-batteries:32",
+  "c1:ev-batteries:33",
+  "c1:ev-batteries:34",
+  "c1:ev-batteries:35",
+  "c1:ev-batteries:36"
+ ],
+ "lead-acid-batteries": [
+  "c1:ev-batteries:88",
+  "c1:ev-batteries:96",
+  "c1:ev-batteries:98",
+  "c2:x-leadacid:8"
+ ],
+ "battery-cells": [
+  "c1:ev-batteries:47",
+  "c1:ev-batteries:27",
+  "c1:ev-batteries:65",
+  "c1:ev-batteries:66",
+  "c1:ev-batteries:33"
+ ],
+ "bms": [
+  "c1:ev-batteries:110",
+  "c1:ev-batteries:111",
+  "c1:ev-batteries:112",
+  "c1:ev-batteries:113"
+ ],
+ "ac-chargers": [
+  "c1:ev-chargers:23",
+  "c1:ev-chargers:28",
+  "c1:ev-chargers:29",
+  "c1:ev-chargers:30",
+  "c1:ev-chargers:44",
+  "c1:ev-chargers:45",
+  "c1:ev-chargers:46",
+  "c1:ev-chargers:49",
+  "c1:ev-chargers:50",
+  "c1:ev-chargers:54",
+  "c1:ev-chargers:40"
+ ],
+ "dc-fast-chargers": [
+  "c1:ev-chargers:9",
+  "c1:ev-chargers:15",
+  "c1:ev-chargers:17",
+  "c1:ev-chargers:37",
+  "c1:ev-chargers:39",
+  "c1:ev-chargers:72",
+  "c1:ev-chargers:81"
+ ],
+ "portable-chargers": [
+  "c1:ev-chargers:51",
+  "c1:ev-chargers:55",
+  "c2:x-electrical:70",
+  "c1:ev-chargers:45"
+ ],
+ "connectors-cables": [
+  "c1:ev-chargers:51",
+  "c1:ev-chargers:60",
+  "c1:ev-chargers:61",
+  "c1:ev-chargers:62",
+  "c1:ev-chargers:63",
+  "c1:ev-chargers:65",
+  "c1:ev-chargers:67",
+  "c1:ev-chargers:72",
+  "c1:ev-chargers:81"
+ ],
+ "battery-swapping-stations": [
+  "c1:electric-scooters:82",
+  "c3:x-swap:11",
+  "c3:x-swap:16"
+ ],
+ "bldc-hub-motors": [
+  "c1:ev-spare-parts:1",
+  "c1:ev-spare-parts:3",
+  "c1:ev-spare-parts:4",
+  "c1:ev-spare-parts:5",
+  "c1:ev-spare-parts:14",
+  "c1:ev-spare-parts:15",
+  "c1:ev-spare-parts:19",
+  "c1:ev-spare-parts:31"
+ ],
+ "motor-controllers": [
+  "c2:x-electrical:11",
+  "c2:x-electrical:17",
+  "c2:x-electrical:64",
+  "c2:x-electrical:71"
+ ],
+ "tyres-wheels": [
+  "c2:x-acc:28",
+  "c1:ev-spare-parts:62",
+  "c1:ev-spare-parts:55",
+  "c1:ev-spare-parts:1"
+ ],
+ "lights-electricals": [
+  "c2:x-electrical:84",
+  "c2:x-electrical:94",
+  "c2:x-electrical:96",
+  "c2:x-electrical:97",
+  "c2:x-electrical:98",
+  "c2:x-electrical:70",
+  "c2:x-electrical:77",
+  "c2:x-electrical:78"
+ ],
+ "brakes-suspension": [
+  "c1:ev-spare-parts:55",
+  "c1:ev-spare-parts:62",
+  "c1:ev-spare-parts:66",
+  "c1:ev-spare-parts:80",
+  "c1:ev-spare-parts:82"
+ ],
+ "helmets": [
+  "c1:ev-accessories:39",
+  "c1:ev-accessories:40",
+  "c1:ev-accessories:0",
+  "c1:ev-accessories:6",
+  "c1:ev-accessories:14",
+  "c1:ev-accessories:15",
+  "c1:ev-accessories:4"
+ ],
+ "mobile-holders": [
+  "c3:x-phone:19",
+  "c2:x-electrical:80",
+  "c2:x-electrical:87",
+  "c2:x-electrical:88"
+ ],
+ "seat-covers": [
+  "c2:x-acc:4",
+  "c2:x-acc:7",
+  "c2:x-acc:5",
+  "c1:ev-accessories:21"
+ ],
+ "toolkits": [
+  "c1:ev-accessories:44",
+  "c1:ev-accessories:45",
+  "c1:ev-accessories:46"
+ ],
+ "ckd-scooter-kits": [
+  "c2:x-ckd:2",
+  "c2:x-ckd:3",
+  "c1:ev-spare-parts:14"
+ ],
+ "skd-kits": [
+  "c2:x-ckd:3",
+  "c1:oem-ckd-kits:44",
+  "c1:oem-ckd-kits:34"
+ ],
+ "chassis-frames": [
+  "c1:oem-ckd-kits:34",
+  "c1:oem-ckd-kits:44",
+  "c1:oem-ckd-kits:57",
+  "c1:oem-ckd-kits:36",
+  "c1:oem-ckd-kits:37"
+ ],
+ "contract-manufacturing": [
+  "c1:oem-ckd-kits:85",
+  "c1:oem-ckd-kits:87",
+  "c1:oem-ckd-kits:36",
+  "c1:oem-ckd-kits:37",
+  "c2:x-ckd:3"
+ ]
+}

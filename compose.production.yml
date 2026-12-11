@@ -1,0 +1,29 @@
+# Production API with an external authenticated MongoDB (for example Atlas).
+# Copy backend/.env.production.example to backend/.env.production first.
+services:
+  api:
+    build:
+      context: .
+      dockerfile: infra/Dockerfile.server
+    env_file: backend/.env.production
+    environment:
+      NODE_ENV: production
+      PORT: 5050
+      HOST: 0.0.0.0
+    ports:
+      - "127.0.0.1:5050:5050"
+    restart: unless-stopped
+    init: true
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    stop_grace_period: 15s
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

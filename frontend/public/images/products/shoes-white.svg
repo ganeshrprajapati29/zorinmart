@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="shoes white"><rect width="400" height="400" fill="#EAF0FD"/><ellipse cx="200" cy="330" rx="130" ry="16" fill="#000" opacity=".07"/>
+    <path d="M70 250 c0-40 18-90 40-110 c14 10 50 26 70 20 l30 40 c30 10 80 14 110 30 c18 10 20 30 10 40 h-250 z" fill="#F2F4F8"/>
+    <path d="M60 290 h282 c6 0 10 6 8 12 l-4 10 h-280 z" fill="#fff" stroke="#DDE3EE" stroke-width="4"/>
+    <path d="M120 170 l24 18 M138 160 l24 18 M156 152 l24 18" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+    <path d="M200 228 c40 4 80 16 110 32" fill="none" stroke="#FF7A00" stroke-width="10" stroke-linecap="round"/></svg>

@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+!.env.production.example
+*.log
+.DS_Store
+uploads/
+.deploy-artifacts/
+
+# Client documents (confidential, keep out of the public repo)
+/doc/

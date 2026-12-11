@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img"><defs><radialGradient id="bg-accessory-400" cx=".5" cy=".42" r=".75"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".55" stop-color="#FDF4FB"/><stop offset="1" stop-color="#FBE3F4"/></radialGradient></defs>
+<rect width="400" height="400" fill="url(#bg-accessory-400)"/><g transform="translate(20 14) scale(0.9)"><ellipse cx="205" cy="300" rx="150" ry="10" fill="#0F172A" opacity=".12"/>
+<path d="M60 230 C60 190 100 170 160 168 L300 160 C340 158 360 180 350 206 C340 230 300 246 240 250 L100 256 C76 256 60 248 60 230 Z" fill="#7C2D12"/>
+<path d="M80 222 C90 196 130 186 170 186 L296 178 C326 178 338 194 330 206" stroke="#FDE68A" stroke-width="3" stroke-dasharray="8 6" fill="none" opacity=".8"/>
+<path d="M120 176 L114 246" stroke="#571f0d" stroke-width="4"/><path d="M170 176 L164 246" stroke="#571f0d" stroke-width="4"/><path d="M220 176 L214 246" stroke="#571f0d" stroke-width="4"/><path d="M270 176 L264 246" stroke="#571f0d" stroke-width="4"/>
+<path d="M90 252 L320 238 L316 262 L100 274 Z" fill="#511d0c"/></g></svg>

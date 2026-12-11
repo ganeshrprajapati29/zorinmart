@@ -1,0 +1,124 @@
+name: zorinmart
+description: "ZorinMart — Shop Global • Live Better. Multi-vendor shopping app (Android + iOS)."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# The following defines the version and build number for your application.
+# A version number is three numbers separated by dots, like 1.2.43
+# followed by an optional build number separated by a +.
+# Both the version and the builder number may be overridden in flutter
+# build by specifying --build-name and --build-number, respectively.
+# In Android, build-name is used as versionName while build-number used as versionCode.
+# Read more about Android versioning at https://developer.android.com/studio/publish/versioning
+# In iOS, build-name is used as CFBundleShortVersionString while build-number is used as CFBundleVersion.
+# Read more about iOS versioning at
+# https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
+# In Windows, build-name is used as the major, minor, and patch parts
+# of the product and file versions while build-number is used as the build suffix.
+version: 1.0.15+17
+
+environment:
+  sdk: ^3.11.5
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.8
+  go_router: ^17.5.0
+  flutter_riverpod: ^2.6.1
+  dio: ^5.11.1
+  flutter_secure_storage: ^11.2.0
+  shared_preferences: ^2.5.6
+  flutter_svg: ^2.3.0
+  intl: ^0.20.3
+  url_launcher: ^6.3.3
+  share_plus: ^13.3.1
+  connectivity_plus: ^7.3.2
+  package_info_plus: ^10.2.2
+  lucide_icons_flutter: ^4.0.0
+  flutter_native_splash: ^2.4.7
+  smooth_page_indicator: ^3.0.0
+  firebase_core: ^5.0.0
+  firebase_messaging: ^17.0.0
+  flutter_local_notifications: ^22.3.2
+  image_picker: ^1.2.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # The "flutter_lints" package below contains a set of recommended lints to
+  # encourage good coding practices. The lint set provided by the package is
+  # activated in the `analysis_options.yaml` file located at the root of your
+  # package. See that file for information about deactivating specific lint
+  # rules and activating additional ones.
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+  mocktail: ^1.0.5
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/brand/emblem.png
+    - assets/brand/wordmark.png
+    - assets/brand/wordmark-tagline.png
+    - assets/brand/badge.png
+    - assets/brand/wordmark-dark.png
+    - assets/brand/wordmark-tagline-dark.png
+    - assets/brand/emblem-art.png
+    - assets/onboarding/
+    - assets/illustrations/
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Inter-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Inter-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Inter-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Inter-ExtraBold.ttf
+          weight: 800
+
+# dart run flutter_launcher_icons
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/brand/export/icon.png
+  image_path_ios: assets/brand/export/icon-ios.png
+  remove_alpha_ios: true
+  min_sdk_android: 21
+  adaptive_icon_background: assets/brand/export/adaptive-background.png
+  adaptive_icon_foreground: assets/brand/export/adaptive-foreground.png
+  adaptive_icon_monochrome: assets/brand/export/adaptive-monochrome.png
+  web:
+    generate: true
+    image_path: assets/brand/export/mark-rounded-512.png
+    background_color: "#FFFFFF"
+    theme_color: "#073A98"
+
+# dart run flutter_native_splash:create
+flutter_native_splash:
+  color: "#073A98"
+  image: assets/brand/export/splash-mark.png
+  branding: assets/brand/export/splash-branding.png
+  android_12:
+    image: assets/brand/export/splash-android12.png
+    color: "#073A98"
+  web: false
+  fullscreen: false

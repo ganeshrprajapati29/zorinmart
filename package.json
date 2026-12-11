@@ -1,0 +1,18 @@
+{
+  "name": "zorinmart",
+  "version": "1.0.0",
+  "description": "ZorinMart — EV B2B marketplace (React + Express + MongoDB)",
+  "scripts": {
+    "test": "npm test --prefix backend",
+    "dev": "concurrently -k -n api,web -c blue,magenta \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "seed": "npm run seed --prefix backend",
+    "lint": "npm run lint --prefix backend && npm run lint --prefix frontend",
+    "build": "npm run build --prefix frontend",
+    "assets": "npm run assets --prefix frontend",
+    "setup": "npm install && npm install --prefix backend && npm install --prefix frontend"
+  },
+  "private": true,
+  "devDependencies": {
+    "concurrently": "^10.0.6"
+  }
+}

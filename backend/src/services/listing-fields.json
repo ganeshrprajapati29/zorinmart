@@ -1,0 +1,748 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "key": "ev-2w",
+      "title": "EV 2-Wheeler Brand",
+      "kind": "vehicle",
+      "pricing": [
+        "Without battery — no warranty",
+        "Without battery — 1-year warranty (motor, controller, wiring harness, chassis)",
+        "Lead-acid 48V-32Ah (12V-32Ah × 4) + charger",
+        "Lead-acid 60V-32Ah (12V-32Ah × 5) + charger",
+        "Lead-acid 72V-32Ah (12V-32Ah × 6) + charger",
+        "Lithium / LFP 48V-30Ah — 1-year warranty",
+        "Lithium / LFP 60V-30Ah — 1-year warranty",
+        "Lithium / LFP 72V-30Ah — 1-year warranty",
+        "Lithium / LFP — 1+1-year warranty",
+        "Lithium / LFP — 1+2-year warranty"
+      ],
+      "fields": []
+    },
+    {
+      "key": "ev-batteries",
+      "title": "EV Batteries",
+      "kind": "battery",
+      "fields": [
+        [
+          "bms",
+          "BMS",
+          [
+            "Smart BMS",
+            "Non-smart BMS",
+            "Both"
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "spare-parts",
+      "title": "EV 2-Wheeler Spare Parts",
+      "kind": "parts",
+      "services": {
+        "Motor": [
+          "Hub Motor",
+          "Mid Drive Motor",
+          "Motor Cover",
+          "Motor Axle",
+          "Motor Bearing",
+          "Hall Sensor"
+        ],
+        "Controller": [
+          "Controller",
+          "Controller Box",
+          "Controller Wiring",
+          "Programming Controller"
+        ],
+        "Battery": [
+          "Lithium Ion Battery",
+          "LFP Battery",
+          "Lead Acid Battery",
+          "Tubular Battery",
+          "Battery Pack",
+          "Battery Cell",
+          "BMS",
+          "Battery Connector"
+        ],
+        "Charger": [
+          "Lithium Charger",
+          "LFP Charger",
+          "Lead Acid Charger",
+          "Fast Charger"
+        ],
+        "Wiring": [
+          "Wiring Harness",
+          "Main Wiring",
+          "Connector Set",
+          "Fuse Holder",
+          "Relay",
+          "MCB"
+        ],
+        "Display Meter": [
+          "LCD Meter",
+          "LED Meter",
+          "TFT Meter",
+          "Speedometer",
+          "Odometer"
+        ],
+        "Lighting": [
+          "Head Light",
+          "Tail Light",
+          "Indicator Light",
+          "DRL Light",
+          "Number Plate Light",
+          "Reflector"
+        ],
+        "Brake": [
+          "Disc Brake",
+          "Drum Brake",
+          "Brake Lever",
+          "Brake Pad",
+          "Brake Shoe",
+          "Brake Disc",
+          "Brake Cable"
+        ],
+        "Suspension": [
+          "Front Fork",
+          "Front Shock Absorber",
+          "Rear Shock Absorber",
+          "Swing Arm"
+        ],
+        "Wheel": [
+          "Alloy Wheel",
+          "Wheel Rim",
+          "Tyre",
+          "Tube",
+          "Wheel Bearing"
+        ],
+        "Handle": [
+          "Handle Bar",
+          "Handle Grip",
+          "Accelerator",
+          "Left Switch",
+          "Right Switch",
+          "Rear View Mirror"
+        ],
+        "Chassis": [
+          "Chassis Frame",
+          "Main Frame",
+          "Sub Frame",
+          "Battery Box"
+        ],
+        "Plastic Body Parts": [
+          "Front Apron",
+          "Front Mudguard",
+          "Rear Mudguard",
+          "Side Panel",
+          "Footboard",
+          "Leg Guard"
+        ],
+        "Seat": [
+          "Seat Assembly",
+          "Seat Cover",
+          "Seat Lock",
+          "Back Rest",
+          "Seat Hinge",
+          "Seat Cushion",
+          "Seat Bracket"
+        ],
+        "Stand": [
+          "Main Stand",
+          "Side Stand",
+          "Stand Spring"
+        ],
+        "Lock Set": [
+          "Ignition Lock",
+          "Seat Lock",
+          "Handle Lock",
+          "Lock Set"
+        ],
+        "Electrical Parts": [
+          "DC Converter",
+          "Horn",
+          "USB Charger",
+          "Reverse Switch",
+          "Side Stand Sensor",
+          "Brake Sensor"
+        ],
+        "GPS & Smart Devices": [
+          "GPS Tracker",
+          "Bluetooth Module",
+          "IoT Device",
+          "Anti Theft System"
+        ],
+        "Fast Moving Parts": [
+          "Nut Bolt",
+          "Washer",
+          "Bush",
+          "Rubber Parts",
+          "Cable Tie",
+          "Clip Set",
+          "Connector Set"
+        ],
+        "Accessories": [
+          "Mobile Holder",
+          "Back Carrier",
+          "Side Guard",
+          "Floor Mat",
+          "Helmet Lock",
+          "Decorative Accessories"
+        ]
+      },
+      "fields": []
+    },
+    {
+      "key": "e-rickshaw",
+      "title": "E-Rickshaw & L5",
+      "kind": "vehicle",
+      "pricing": [
+        "Without battery — no warranty",
+        "Without battery — 1-year warranty (motor, controller, wiring harness, chassis)",
+        "Lead-acid 48V + charger",
+        "Lead-acid 60V + charger",
+        "Lithium / LFP — 1-year warranty",
+        "Lithium / LFP — 1+2-year warranty"
+      ],
+      "fields": []
+    },
+    {
+      "key": "ckd-container",
+      "title": "OEM Manufacturing & CKD",
+      "kind": "ckd",
+      "fields": [
+        [
+          "modelType",
+          "Model type",
+          [
+            "Single model",
+            "Mix model"
+          ]
+        ],
+        [
+          "containerType",
+          "Container type",
+          [
+            "20 feet",
+            "40 feet"
+          ]
+        ],
+        [
+          "qtyPerContainer",
+          "Quantity per container",
+          "number"
+        ],
+        [
+          "oemBrand",
+          "OEM brand"
+        ],
+        [
+          "singleQty",
+          "Single light model quantity",
+          "number"
+        ],
+        [
+          "singleNoWarranty",
+          "Single light price without warranty (INR)",
+          "number"
+        ],
+        [
+          "singleWarranty",
+          "Single light price with warranty (INR)",
+          "number"
+        ],
+        [
+          "doubleQty",
+          "Double light model quantity",
+          "number"
+        ],
+        [
+          "doubleNoWarranty",
+          "Double light price without warranty (INR)",
+          "number"
+        ],
+        [
+          "doubleWarranty",
+          "Double light price with warranty (INR)",
+          "number"
+        ],
+        [
+          "chassisWeight",
+          "Chassis weight"
+        ],
+        [
+          "bodyMaterial",
+          "Body material"
+        ],
+        [
+          "motor",
+          "Motor"
+        ],
+        [
+          "motorBrand",
+          "Motor brand"
+        ],
+        [
+          "controller",
+          "Controller"
+        ],
+        [
+          "controllerCurrent",
+          "Controller current"
+        ]
+      ]
+    },
+    {
+      "key": "chargers-solar",
+      "title": "EV Charger & Solar",
+      "kind": "charger",
+      "fields": []
+    },
+    {
+      "key": "banking",
+      "title": "Banking & Finance",
+      "kind": "services",
+      "services": {
+        "Business Loan": [
+          "EV Dealer Finance",
+          "EV OEM Finance"
+        ],
+        "2-Wheeler & 3-Wheeler Finance": [
+          "EV Scooter Finance",
+          "EV 2-Wheeler Loan",
+          "EV Three Wheeler Finance"
+        ],
+        "Insurance": [
+          "EV Vehicle Insurance",
+          "EV Scooter Insurance",
+          "EV Three Wheeler Insurance",
+          "EV Battery Insurance",
+          "Extended Warranty",
+          "Other EV Insurance"
+        ]
+      },
+      "fields": []
+    },
+    {
+      "key": "logistics",
+      "title": "Logistics & Transport",
+      "kind": "logistics",
+      "services": {
+        "Logistics": [
+          "EV Vehicle Transporter",
+          "EV Scooter Transporter",
+          "EV Three Wheeler Transporter",
+          "EV Battery Transporter",
+          "EV Spare Parts Transporter",
+          "EV Courier Service",
+          "EV Parcel Service",
+          "EV Reverse Pickup Service",
+          "EV PAN India Logistics"
+        ]
+      },
+      "fields": [
+        [
+          "vehicleDetails",
+          "Vehicle details"
+        ],
+        [
+          "gpsTracking",
+          "GPS tracking available",
+          [
+            "Yes",
+            "No"
+          ]
+        ],
+        [
+          "liveTracking",
+          "Live tracking link for customers",
+          [
+            "Yes",
+            "No"
+          ]
+        ],
+        [
+          "googleProfile",
+          "Google Business profile link"
+        ]
+      ]
+    },
+    {
+      "key": "digital-marketing",
+      "title": "Digital Marketing",
+      "kind": "services",
+      "services": {
+        "Digital Marketing": [
+          "Digital Marketing Agency",
+          "Social Media Marketing",
+          "Facebook Marketing",
+          "Instagram Marketing",
+          "LinkedIn Marketing",
+          "YouTube Marketing",
+          "Google Ads",
+          "Meta Ads",
+          "SEO Service",
+          "Lead Generation",
+          "WhatsApp Marketing",
+          "Bulk SMS Marketing",
+          "Email Marketing",
+          "Content Marketing",
+          "Online Reputation Management"
+        ],
+        "Influencer Marketing": [
+          "YouTube Influencer",
+          "Instagram Influencer",
+          "Facebook Influencer",
+          "LinkedIn Influencer",
+          "EV Influencer",
+          "Regional Influencer",
+          "Celebrity Influencer"
+        ],
+        "Photography & Videography": [
+          "Photographer",
+          "Videographer",
+          "Drone Videography",
+          "Product Photography",
+          "Product Videography",
+          "Corporate Shoot",
+          "Reel Creator",
+          "YouTube Video Creator",
+          "Short Video Creator"
+        ],
+        "Canopy & Ground Activity": [
+          "Canopy Activity",
+          "Road Show",
+          "Dealer Meet",
+          "Product Launch Event",
+          "Mall Promotion",
+          "Market Promotion",
+          "Sampling Activity",
+          "BTL Activity",
+          "Brand Activation",
+          "Society Promotion"
+        ],
+        "Newspaper & Media": [
+          "Newspaper Advertising",
+          "Classified Advertisement",
+          "Display Advertisement",
+          "Magazine Advertisement",
+          "Press Release",
+          "Media Coverage",
+          "News Publishing",
+          "PR Service"
+        ],
+        "Hoarding & Outdoor": [
+          "Hoarding Advertising",
+          "Billboard Advertising",
+          "Pole Kiosk Advertising",
+          "Bus Shelter Advertising",
+          "Metro Advertising",
+          "Wall Painting",
+          "Outdoor Branding",
+          "Traffic Booth Advertising"
+        ],
+        "Printing Solutions": [
+          "Visiting Card Printing",
+          "Pamphlet Printing",
+          "Leaflet Printing",
+          "Brochure Printing",
+          "Catalogue Printing",
+          "Sticker Printing",
+          "Flex Printing",
+          "Banner Printing",
+          "Sunboard Printing",
+          "Vinyl Printing",
+          "Acrylic Board",
+          "LED Sign Board",
+          "T-Shirt Printing",
+          "Corporate Printing"
+        ],
+        "Website & Software": [
+          "Website Design",
+          "Website Development",
+          "Mobile App Development",
+          "CRM Software",
+          "ERP Software",
+          "Custom Software",
+          "Domain Registration",
+          "Hosting Service"
+        ]
+      },
+      "fields": []
+    },
+    {
+      "key": "legal",
+      "title": "Legal Services",
+      "kind": "services",
+      "services": {
+        "Legal Services": [
+          "Civil Cases",
+          "Consumer Court Matters",
+          "Warrant Assistance",
+          "Legal Notice Service",
+          "Agreement Drafting",
+          "Business Registration",
+          "GST Service",
+          "Trademark Service",
+          "Copyright Service",
+          "Patent Service",
+          "Company Compliance",
+          "Contract Review",
+          "Litigation Support",
+          "Arbitration Service",
+          "Mediation Service",
+          "Online Consultation",
+          "Document Verification",
+          "ICAT Related Services",
+          "NATRAX Related Services",
+          "Other Legal Service"
+        ]
+      },
+      "fields": []
+    },
+    {
+      "key": "dealer-network",
+      "title": "Dealer Network",
+      "kind": "dealer",
+      "fields": [
+        [
+          "brandsDealt",
+          "Brands you currently deal in"
+        ],
+        [
+          "showroomArea",
+          "Showroom area"
+        ],
+        [
+          "monthlyVolume",
+          "Average monthly sales (units)"
+        ],
+        [
+          "serviceCenter",
+          "Service centre available?"
+        ]
+      ]
+    },
+    {
+      "key": "accessories",
+      "title": "Accessories & Gift Articles",
+      "kind": "gifts",
+      "services": {
+        "Gift Articles": [
+          "Corporate Gifts",
+          "Promotional Gifts",
+          "Customized Gifts",
+          "Trophy & Awards",
+          "Medals",
+          "Diary",
+          "Calendar",
+          "Pen Set",
+          "Gift Set",
+          "Bag",
+          "Trolley Bag",
+          "Water Bottle",
+          "Coffee Mug",
+          "Key Chain",
+          "Helmet Branding",
+          "First Aid Kit",
+          "Tool Kit"
+        ],
+        "Electronics Gadgets": [
+          "Power Bank",
+          "Bluetooth Speaker",
+          "Earbuds",
+          "Smart Watch",
+          "USB Drive",
+          "Mobile Accessories",
+          "Computer Accessories",
+          "Wireless Charger",
+          "Promotional Gadgets",
+          "Smart Devices"
+        ],
+        "Home Appliances": [
+          "Mixer Grinder",
+          "Electric Kettle",
+          "Induction Cooktop",
+          "Iron",
+          "Fan",
+          "Air Cooler",
+          "Water Purifier",
+          "Kitchen Appliances",
+          "Small Home Appliances"
+        ],
+        "EV Rider Accessories": [
+          "Helmets",
+          "Mobile Holders",
+          "Seat Covers",
+          "Body Covers",
+          "Riding Gloves",
+          "Tool Kits"
+        ]
+      },
+      "fields": []
+    }
+  ],
+  "specFields": [
+    [
+      "motorPower",
+      "Motor power",
+      "1000W / 1200W"
+    ],
+    [
+      "motorCompany",
+      "Motor company (OEM)",
+      "e.g. MAC"
+    ],
+    [
+      "controller",
+      "Controller voltage",
+      "48V / 60V / 72V"
+    ],
+    [
+      "controllerCurrent",
+      "Controller current",
+      "35A"
+    ],
+    [
+      "batteryType",
+      "Battery type",
+      "Lead acid / LFP / NMC"
+    ],
+    [
+      "batteryVoltage",
+      "Battery voltage",
+      "48V / 60V / 72V"
+    ],
+    [
+      "batteryCapacity",
+      "Battery capacity",
+      "30Ah / 32Ah"
+    ],
+    [
+      "chargingTime",
+      "Charging time",
+      "Hours"
+    ],
+    [
+      "topSpeed",
+      "Top speed",
+      "km/h"
+    ],
+    [
+      "range",
+      "Range",
+      "km"
+    ],
+    [
+      "frontBrake",
+      "Front brake",
+      "Disc / Drum"
+    ],
+    [
+      "rearBrake",
+      "Rear brake",
+      "Disc / Drum"
+    ],
+    [
+      "frontSuspension",
+      "Front suspension",
+      "Telescopic / Hydraulic"
+    ],
+    [
+      "rearSuspension",
+      "Rear suspension",
+      "Dual shock / Mono shock"
+    ],
+    [
+      "frontTyre",
+      "Front tyre size",
+      "10 inch / 90-90-12"
+    ],
+    [
+      "rearTyre",
+      "Rear tyre size",
+      "10 inch / 90-90-12"
+    ],
+    [
+      "chassisWeight",
+      "Chassis weight",
+      "kg"
+    ],
+    [
+      "loadCapacity",
+      "Load capacity",
+      "kg"
+    ],
+    [
+      "bodyMaterial",
+      "Body material",
+      "ABS / PP, 2.9 mm"
+    ]
+  ],
+  "batteryRows": [
+    "LI battery 48V-30Ah",
+    "LI battery 60V-30Ah",
+    "LI battery 72V-30Ah",
+    "LFP battery 48V-30Ah",
+    "LFP battery 60V-30Ah",
+    "LFP battery 72V-30Ah",
+    "Lead-acid 12V-32Ah",
+    "LFP cell 3.2V 15000mAh",
+    "NMC cell 3.6V 2600mAh",
+    "Sodium cell 3.2V 15000mAh",
+    "NMC + LFP cell 3.2V 15000mAh"
+  ],
+  "logisticsRates": [
+    [
+      "EV two-wheeler carrier — 12 vehicles",
+      "Up & down per km"
+    ],
+    [
+      "EV two-wheeler carrier — 24 vehicles",
+      "Up & down per km"
+    ],
+    [
+      "EV two-wheeler carrier — 32 vehicles",
+      "Up & down per km"
+    ],
+    [
+      "EV two-wheeler carrier — 40 vehicles",
+      "One side per km"
+    ],
+    [
+      "EV three-wheeler carrier — 6 vehicles",
+      "Up & down per km"
+    ],
+    [
+      "EV three-wheeler carrier — 12 vehicles",
+      "Up & down per km"
+    ],
+    [
+      "EV three-wheeler carrier — 18 vehicles",
+      "Up & down per km"
+    ],
+    [
+      "Local courier",
+      "Per kg"
+    ],
+    [
+      "State courier",
+      "Per kg"
+    ],
+    [
+      "PAN India courier",
+      "Per kg"
+    ],
+    [
+      "Express courier",
+      "Per kg"
+    ],
+    [
+      "Local parcel",
+      "Per kg"
+    ],
+    [
+      "PAN India parcel",
+      "Per kg"
+    ]
+  ]
+}

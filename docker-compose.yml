@@ -1,0 +1,36 @@
+# Local dependencies: `docker compose up -d mongo redis`
+# Full stack (production-like): `docker compose --profile full up --build`
+services:
+  mongo:
+    image: mongo:7
+    ports: ["27017:27017"]
+    volumes: [mongo-data:/data/db]
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.runCommand({ ping: 1 })"]
+      interval: 10s
+      retries: 5
+  redis:
+    image: redis:7-alpine
+    ports: ["6379:6379"]
+  api:
+    profiles: [full]
+    build: { context: ., dockerfile: infra/Dockerfile.server }
+    env_file: backend/.env
+    environment:
+      # Local HTTP preview only. Use compose.production.yml for deployment.
+      NODE_ENV: development
+      LOG_PRETTY: 'false'
+      TRUST_PROXY_HOPS: 1
+      MONGODB_URI: mongodb://mongo:27017/zorinmart
+      REDIS_URL: redis://redis:6379
+      CLIENT_ORIGINS: http://localhost:8080
+      PUBLIC_SITE_URL: http://localhost:8080
+    depends_on:
+      mongo: { condition: service_healthy }
+  web:
+    profiles: [full]
+    build: { context: ., dockerfile: infra/Dockerfile.client }
+    ports: ["8080:80"]
+    depends_on: [api]
+volumes:
+  mongo-data:

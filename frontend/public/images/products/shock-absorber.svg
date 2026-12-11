@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img"><defs><radialGradient id="bg-parts-400" cx=".5" cy=".42" r=".75"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".55" stop-color="#F6F7F9"/><stop offset="1" stop-color="#E4E7EC"/></radialGradient></defs>
+<rect width="400" height="400" fill="url(#bg-parts-400)"/><g transform="translate(20 14) scale(0.9)"><ellipse cx="200" cy="320" rx="90" ry="8" fill="#0F172A" opacity=".12"/>
+<circle cx="200" cy="74" r="20" fill="#475569"/><circle cx="200" cy="74" r="8" fill="#E2E8F0"/>
+<circle cx="200" cy="300" r="20" fill="#475569"/><circle cx="200" cy="300" r="8" fill="#E2E8F0"/>
+<rect x="186" y="86" width="28" height="200" rx="6" fill="#94A3B8"/>
+<rect x="160" y="100" width="80" height="16" rx="6" fill="#334155"/><rect x="160" y="270" width="80" height="16" rx="6" fill="#334155"/>
+<polyline points="164,120 236,138 164,156 236,174 164,192 236,210 164,228 236,246 164,264" stroke="#FF5100" stroke-width="12" fill="none" stroke-linejoin="round" stroke-linecap="round"/></g></svg>

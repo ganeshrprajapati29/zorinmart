@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="powerbank black"><rect width="400" height="400" fill="#FFF7DB"/><ellipse cx="200" cy="330" rx="130" ry="16" fill="#000" opacity=".07"/>
+    <rect x="130" y="70" width="140" height="260" rx="24" fill="#1F2937"/><rect x="152" y="96" width="96" height="40" rx="10" fill="#0B1530"/>
+    <text x="200" y="124" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="800" fill="#7CF29B" text-anchor="middle">100%</text>
+    <rect x="174" y="300" width="52" height="10" rx="5" fill="#000" opacity=".5"/><path d="M206 176 l-24 40 h18 l-6 34 26 -44 h-18 z" fill="#FF7A00"/></svg>

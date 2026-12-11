@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="airfryer black"><rect width="400" height="400" fill="#FFF1E3"/><ellipse cx="200" cy="330" rx="130" ry="16" fill="#000" opacity=".07"/>
+    <rect x="110" y="70" width="180" height="250" rx="60" fill="#273449"/><rect x="140" y="100" width="120" height="50" rx="14" fill="#0B1530"/>
+    <text x="200" y="134" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="800" fill="#FF7A00" text-anchor="middle">180°</text>
+    <rect x="128" y="180" width="144" height="110" rx="26" fill="#3b485d"/><rect x="170" y="226" width="60" height="16" rx="8" fill="#C9D2E0"/></svg>

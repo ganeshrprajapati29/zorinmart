@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="speaker orange"><rect width="400" height="400" fill="#EAF0FD"/><ellipse cx="200" cy="330" rx="130" ry="16" fill="#000" opacity=".07"/>
+    <rect x="84" y="150" width="232" height="150" rx="70" fill="#FF7A00"/><rect x="84" y="150" width="232" height="150" rx="70" fill="url(#mesh)" opacity=".35"/>
+    <defs><pattern id="mesh" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="2" fill="#000"/></pattern></defs>
+    <circle cx="150" cy="225" r="40" fill="#d14c00"/><circle cx="250" cy="225" r="40" fill="#d14c00"/><circle cx="150" cy="225" r="16" fill="#14213D"/><circle cx="250" cy="225" r="16" fill="#14213D"/>
+    <rect x="170" y="128" width="60" height="22" rx="8" fill="#14213D"/></svg>

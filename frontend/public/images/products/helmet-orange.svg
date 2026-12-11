@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img"><defs><radialGradient id="bg-accessory-400" cx=".5" cy=".42" r=".75"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".55" stop-color="#FDF4FB"/><stop offset="1" stop-color="#FBE3F4"/></radialGradient></defs>
+<rect width="400" height="400" fill="url(#bg-accessory-400)"/><g transform="translate(20 14) scale(0.9)"><defs><linearGradient id="hl24" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff7d40"/><stop offset="1" stop-color="#cc4100"/></linearGradient></defs>
+<ellipse cx="200" cy="312" rx="120" ry="10" fill="#0F172A" opacity=".12"/>
+<path d="M88 236 C80 150 140 84 220 86 C290 88 330 150 324 224 L320 270 L200 284 C150 286 110 276 92 262 Z" fill="url(#hl24)"/>
+<path d="M190 150 C250 140 314 160 322 214 L318 246 L200 250 C186 220 180 180 190 150 Z" fill="#0F172A"/>
+<path d="M206 162 C250 156 296 170 306 204" stroke="#fff" stroke-opacity=".35" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M110 150 C140 110 180 98 220 98" stroke="#fff" stroke-opacity=".4" stroke-width="8" fill="none" stroke-linecap="round"/>
+<path d="M100 248 C140 262 180 264 200 262" stroke="#0F172A" stroke-width="10" stroke-linecap="round" fill="none"/></g></svg>
