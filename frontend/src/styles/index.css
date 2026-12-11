@@ -75,3 +75,30 @@
 @keyframes shimmer {
   100% { transform: translateX(100%); }
 }
+
+/* ---------------------------------------------------------------- ZorinMart hero animations */
+@keyframes zm-float { 0%, 100% { transform: translateY(0) rotate(var(--zm-rot, 0deg)); } 50% { transform: translateY(-14px) rotate(var(--zm-rot, 0deg)); } }
+@keyframes zm-spin { to { transform: rotate(360deg); } }
+@keyframes zm-pop { 0% { opacity: 0; transform: scale(.6) rotate(-12deg); } 70% { transform: scale(1.08) rotate(4deg); } 100% { opacity: 1; transform: scale(1) rotate(-6deg); } }
+@keyframes zm-rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes zm-art-in { from { opacity: 0; transform: translateX(40px) scale(.9); } to { opacity: 1; transform: translateX(0) scale(1); } }
+@keyframes zm-pulse-ring { 0% { box-shadow: 0 0 0 0 rgb(255 122 0 / .55); } 100% { box-shadow: 0 0 0 18px rgb(255 122 0 / 0); } }
+@keyframes zm-sheen { 0% { transform: translateX(-120%) skewX(-20deg); } 60%, 100% { transform: translateX(260%) skewX(-20deg); } }
+@keyframes zm-progress { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes zm-drift { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(18px, -12px); } }
+
+.zm-float { animation: zm-float 4.5s ease-in-out infinite; }
+.zm-float-slow { animation: zm-float 6.5s ease-in-out infinite; }
+.zm-spin-slow { animation: zm-spin 28s linear infinite; }
+.zm-drift { animation: zm-drift 9s ease-in-out infinite; }
+.zm-pop { animation: zm-pop .7s cubic-bezier(.2, .9, .3, 1.3) both; }
+.zm-rise { animation: zm-rise .6s cubic-bezier(.2, .8, .2, 1) both; }
+.zm-art-in { animation: zm-art-in .8s cubic-bezier(.2, .8, .2, 1) both; }
+.zm-pulse { animation: zm-pulse-ring 1.8s ease-out infinite; }
+.zm-sheen { position: relative; overflow: hidden; }
+.zm-sheen::after { content: ''; position: absolute; inset: 0; width: 40%; background: linear-gradient(90deg, transparent, rgb(255 255 255 / .45), transparent); animation: zm-sheen 3.2s ease-in-out infinite; pointer-events: none; }
+.zm-progress { transform-origin: left; animation: zm-progress linear both; }
+
+@media (prefers-reduced-motion: reduce) {
+  .zm-float, .zm-float-slow, .zm-spin-slow, .zm-drift, .zm-pop, .zm-rise, .zm-art-in, .zm-pulse, .zm-sheen::after, .zm-progress { animation: none !important; }
+}
